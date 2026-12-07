@@ -131,7 +131,7 @@ Database settings are read from environment variables, defined in `docker-compos
 | `DB_HOST`     | `db`        | Database host     |
 | `DB_PORT`     | `5432`      | Database port     |
 
-> **Note:** The default credentials, `DEBUG = True`, and the `SECRET_KEY` in `settings.py` are for local development only. Move them to environment variables and change them before deploying anywhere public.
+> **Note:** `DJANGO_SECRET_KEY`, `DJANGO_DEBUG`, `DJANGO_ALLOWED_HOSTS` and the database credentials are read from environment variables (see [`.env.example`](.env.example)). The defaults are for local development only; the app refuses to start with the dev secret key when `DJANGO_DEBUG` is not `True`.
 
 ## Common Commands
 
